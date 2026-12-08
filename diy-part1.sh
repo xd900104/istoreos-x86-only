@@ -23,4 +23,3 @@ echo 'src-git openclash https://github.com/vernesong/OpenClash.git' >> feeds.con
 
 ./scripts/feeds update -a
 ./scripts/feeds install -a
-t
